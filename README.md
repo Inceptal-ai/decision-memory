@@ -2,7 +2,8 @@
 
 Decision Memory flags when a change puts a prior approval in doubt. It shows the condition, quotes the evidence, and asks the owner what to do next. It does not change the approval.
 
-**[Try the live prototype](https://8dbf855c-a835-4f9b-a4ba-c73219597276.vip.gensparksite.com)** · **[See an example review packet](examples/sample-review-packet.txt)**
+**[See an example review packet](examples/sample-review-packet.txt)**
+
 
 ## Try it in a minute
 
