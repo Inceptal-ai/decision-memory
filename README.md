@@ -2,8 +2,7 @@
 
 Decision Memory flags when a change puts a prior approval in doubt. It shows the condition, quotes the evidence, and asks the owner what to do next. It does not change the approval.
 
-**[See an example review packet](examples/sample-review-packet.txt)**
-
+**[Try the live prototype](https://inceptal-ai.github.io/decision-memory/)** · **[See an example review packet](examples/sample-review-packet.txt)**
 
 ## Try it in a minute
 
@@ -23,4 +22,4 @@ For a contrast, paste `Topaz Inbox will now retain records for 31 days, includin
 - [Test results](docs/test-results.md) — internal synthetic tests and what remains unproven.
 - [Roadmap](docs/roadmap.md) — what we would build next, separate from what exists today.
 
-This companion contains documentation and a synthetic example, not a source-code release. The hosted prototype uses sample records only; nothing is sent, and no approval is changed.
+This repository contains the browser prototype, documentation, and a synthetic example. It does not contain the planned private application. The prototype uses sample records only; nothing is sent, and no approval is changed.
