@@ -1,0 +1,11 @@
+DECISION MEMORY — SAMPLE NOTICE CHECK
+
+Breach found · Ask the owner
+The new period of 31 days is 7 days over the 24-day cap. Ask the owner whether to reduce it or review a new limit. No message sent.
+DM-001 · Revision 1 · Topaz Inbox · Active and unchanged
+Why it applies: the notice and approval name the same record set, and the notice explicitly changes retention for its records.
+Approval [topaz-approval]: The approval applies to records in the Topaz Inbox. Approved maximum: 24 days.
+Update [pasted notice]: Topaz Inbox will now delete records after 31 days rather than 12 days.
+Question for the owner: Should Topaz Inbox return to 24 days or less, or should the proposed 31-day period go through a separate approval?
+
+Nothing was sent. No approval was changed.
